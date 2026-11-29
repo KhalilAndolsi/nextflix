@@ -38,6 +38,8 @@ yarn-error.log*
 .env.test
 .env.production
 
+.open-next
+.wrangler/
 
 # vercel
 .vercel
@@ -47,3 +49,6 @@ yarn-error.log*
 next-env.d.ts
 
 /generated/prisma
+/dist/
+.vinext/
+.cloudflare/

@@ -15,7 +15,12 @@
     "start": "next start",
     "lint": "next lint",
     "postinstall": "prisma generate",
-    "db:migrate": "prisma migrate dev"
+    "db:migrate": "prisma migrate dev",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "vinext-cloudflare deploy",
+    "deploy": "npm run deploy:vinext"
   },
   "dependencies": {
     "@better-auth/prisma-adapter": "^1.7.5",
@@ -33,6 +38,7 @@
     "@react-email/components": "^1.0.12",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
+    "@vinext/cloudflare": "^1.5.0",
     "axios": "^1.10.0",
     "better-auth": "^1.7.5",
     "class-variance-authority": "^0.7.1",
@@ -43,27 +49,35 @@
     "next": "^15.5.25",
     "next-themes": "^0.4.6",
     "nuqs": "^2.4.3",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-hook-form": "^7.88.0",
+    "react-server-dom-webpack": "^19.3.1",
     "resend": "^6.28.1",
     "sonner": "^2.0.8",
     "swiper": "^11.2.10",
     "tailwind-merge": "^3.3.1",
     "usehooks-ts": "^3.1.1",
+    "vinext": "^1.4.7",
     "zod": "^4.6.5"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.0",
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-rsc": "^0.5.39",
+    "cf": "^1.0.0-rc.6",
     "eslint": "^9",
     "eslint-config-next": "^15.5.25",
     "prisma": "^7.10.1",
     "tailwindcss": "^4",
     "tw-animate-css": "^1.3.5",
-    "typescript": "^5"
-  }
+    "typescript": "^5",
+    "vite": "^8.3.0"
+  },
+  "type": "module"
 }
